@@ -1,4 +1,4 @@
-- Hello! I'm Mike Jasper, a writer of technical docs as well as fictional docs. This site contains my tech writing portfolio and the publishing processes for my small indie press.
+- Hello! I'm Mike Jasper, a writer of technical docs as well as fiction (novels, short stories, the occasional comic). This site contains my tech writing portfolio and the publishing processes for my small indie press.
 - How to reach me: [LinkedIn](https://www.linkedin.com/in/mikejasper/) (tech writing) and [michaeljasper.net](https://michaeljasper.net) (fiction) 
 
 <!---
